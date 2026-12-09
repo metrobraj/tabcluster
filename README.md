@@ -7,7 +7,6 @@ tabCluster transforms ordinary consumer devices into a unified virtual supercomp
 The live host dashboard is deployed on Render and accessible via a public URL, making it effortless to spawn a cluster room instantly from any browser.  
 To access: https://tabcluster-c2c-2026-tig5.onrender.com
 
-Hackathon project at ACM code2create @ VIT Vellore
 
 ---
 
