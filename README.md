@@ -28,7 +28,7 @@ To access: https://tabcluster-c2c-2026-tig5.onrender.com
 
 ## How It Works Under the Hood
 
-under the hood, we got
+under the hood, we have
 
 1. **P2P Mesh Setup & Signaling**
    * The Host (Master Node) opens a room and registers its peer ID with a lightweight PeerJS signaling server.
